@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EBNE MIRAJ MALIK | CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .cv-container {
+            max-width: 1000px;
+            margin: 100px auto 50px;
+            padding: 40px;
+            background-color: var(--card-bg);
+            box-shadow: 0 5px 25px var(--shadow);
+            border-radius: 10px;
+        }
+        
+        .cv-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .cv-name {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .cv-title {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        
+        .cv-contact {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .cv-section {
+            margin-bottom: 40px;
+        }
+        
+        .cv-section-title {
+            font-size: 1.5rem;
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .cv-item {
+            margin-bottom: 25px;
+        }
+        
+        .cv-item-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .cv-item-subtitle {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .cv-item-date {
+            color: var(--text-light);
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        
+        .cv-skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .cv-skill {
+            padding: 8px 15px;
+            background-color: var(--light-bg);
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .back-to-cv {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 4px;
+        }
+        
+        @media (max-width: 768px) {
+            .cv-container {
+                padding: 20px;
+                margin: 80px auto 30px;
+            }
+            
+            .cv-name {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="cv-container">
+            <div class="cv-header">
+                <h1 class="cv-name">EBNE MIRAJ MALIK</h1>
+                <div class="cv-title">Technical Expert | Web Developer | WordPress Specialist</div>
+                <div class="cv-contact">
+                    <div>📧 contact@ebnemiraj.com</div>
+                    <div>📱 +880 1234 567890</div>
+                    <div>📍 Dhaka, Bangladesh</div>
+                </div>
+            </div>
+            
+            <div class="cv-section">
+                <h2 class="cv-section-title">Professional Summary</h2>
+                <p>Experienced Technical Expert with a demonstrated history of working in the web development industry. Skilled in HTML, CSS, JavaScript, WordPress, and responsive web design. Strong engineering professional with a focus on creating efficient, scalable, and user-friendly web solutions.</p>
+            </div>
+            
+            <div class="cv-section">
+                <h2 class="cv-section-title">Experience</h2>
+                
+                <div class="cv-item">
+                    <div class="cv-item-title">Technical Expert</div>
+                    <div class="cv-item-subtitle">Hostseba · Full-time</div>
+                    <div class="cv-item-date">Jan 2020 - Present · 3 yrs 10 mos</div>
+                    <ul>
+                        <li>Developed and maintained responsive web applications using HTML, CSS, and JavaScript</li>
+                        <li>Created custom WordPress themes and plugins for various clients</li>
+                        <li>Optimized website performance and implemented SEO best practices</li>
+                        <li>Provided technical consulting and solutions for client projects</li>
+                    </ul>
+                </div>
+                
+                <div class="cv-item">
+                    <div class="cv-item-title">Web Developer</div>
+                    <div class="cv-item-subtitle">Tech Solutions BD · Full-time</div>
+                    <div class="cv-item-date">Mar 2018 - Dec 2019 · 1 yr 10 mos</div>
+                    <ul>
+                        <li>Built responsive websites for clients across various industries</li>
+                        <li>Collaborated with designers to implement UI/UX designs</li>
+                        <li>Integrated third-party APIs and services</li>
+                        <li>Performed website maintenance and updates</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="cv-section">
+                <h2 class="cv-section-title">Education</h2>
+                
+                <div class="cv-item">
+                    <div class="cv-item-title">Bachelor of Science in Computer Science</div>
+                    <div class="cv-item-subtitle">University of Dhaka</div>
+                    <div class="cv-item-date">2014 - 2018</div>
+                </div>
+            </div>
+            
+            <div class="cv-section">
+                <h2 class="cv-section-title">Skills</h2>
+                
+                <div class="cv-skills">
+                    <span class="cv-skill">HTML5</span>
+                    <span class="cv-skill">CSS3</span>
+                    <span class="cv-skill">JavaScript</span>
+                    <span class="cv-skill">WordPress</span>
+                    <span class="cv-skill">Responsive Design</span>
+                    <span class="cv-skill">UI/UX Design</span>
+                    <span class="cv-skill">Git</span>
+                    <span class="cv-skill">Web Performance</span>
+                    <span class="cv-skill">SEO</span>
+                    <span class="cv-skill">PHP</span>
+                    <span class="cv-skill">REST APIs</span>
+                </div>
+            </div>
+            
+            <div class="cv-section">
+                <h2 class="cv-section-title">Certifications</h2>
+                
+                <div class="cv-item">
+                    <div class="cv-item-title">Advanced Web Development</div>
+                    <div class="cv-item-subtitle">Coursera · Issued Dec 2019</div>
+                </div>
+                
+                <div class="cv-item">
+                    <div class="cv-item-title">JavaScript Algorithms and Data Structures</div>
+                    <div class="cv-item-subtitle">freeCodeCamp · Issued Aug 2019</div>
+                </div>
+            </div>
+            
+            <a href="index.html" class="back-to-cv">← Back to Portfolio</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

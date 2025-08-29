@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EBNE MIRAJ MALIK | Technical Expert</title>
+    <meta name="description" content="Portfolio of EBNE MIRAJ MALIK, Technical Expert at Hostseba">
+    <meta property="og:title" content="EBNE MIRAJ MALIK | Technical Expert">
+    <meta property="og:description" content="Portfolio of EBNE MIRAJ MALIK, Technical Expert at Hostseba">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/profile.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+</head>
+<body>
+    <!-- Particle Background Canvas -->
+    <canvas id="particle-canvas"></canvas>
+    
+    <!-- Floating Shapes -->
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">EBNE<span>MIRAJ</span></a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#chatbot" class="nav-link">AI Chat</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle">🌙</button>
+                <button class="theme-toggle" id="rainbow-toggle">🌈</button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h1 class="hero-title">Hi, I'm Ebne Miraj Malik</h1>
+            <div class="hero-subtitle" id="typing-text"></div>
+            <div class="hero-btns">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="assets/profile.jpg" alt="Ebne Miraj Malik">
+                </div>
+                <div class="about-text">
+                    <h3>Technical Expert at Hostseba</h3>
+                    <p>Hello! I'm Ebne Miraj Malik, a passionate technical expert with extensive experience in web development, system administration, and technical consulting. I enjoy creating innovative solutions and helping businesses achieve their technical goals.</p>
+                    <p>With a strong background in both frontend and backend technologies, I bring a comprehensive approach to every project I work on.</p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span>Name:</span> Ebne Miraj Malik
+                        </div>
+                        <div class="info-item">
+                            <span>Email:</span> contact@ebnemiraj.com
+                        </div>
+                        <div class="info-item">
+                            <span>Age:</span> 28
+                        </div>
+                        <div class="info-item">
+                            <span>From:</span> Dhaka, Bangladesh
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-container">
+                <div class="skill-item card-3d">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3 class="skill-title">HTML/CSS</h3>
+                    <p class="skill-desc">Creating responsive, accessible, and aesthetically pleasing web interfaces with modern CSS techniques.</p>
+                </div>
+                <div class="skill-item card-3d">
+                    <div class="skill-icon"><i class="fab fa-js"></i></div>
+                    <h3 class="skill-title">JavaScript</h3>
+                    <p class="skill-desc">Building interactive web applications with vanilla JS and modern frameworks for enhanced user experiences.</p>
+                </div>
+                <div class="skill-item card-3d">
+                    <div class="skill-icon"><i class="fab fa-wordpress"></i></div>
+                    <h3 class="skill-title">WordPress</h3>
+                    <p class="skill-desc">Developing custom themes, plugins, and solutions for WordPress to create powerful content management systems.</p>
+                </div>
+                <div class="skill-item card-3d">
+                    <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3 class="skill-title">Responsive Design</h3>
+                    <p class="skill-desc">Ensuring websites work flawlessly across all devices and screen sizes with mobile-first approaches.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="wordpress">WordPress</button>
+                <button class="filter-btn" data-filter="javascript">JavaScript</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <img src="assets/proj1.jpg" alt="Project 1" class="project-img">
+                    <div class="project-content">
+                        <h3 class="project-title">E-Commerce Website</h3>
+                        <p class="project-desc">A fully responsive e-commerce platform with product filtering, cart functionality, and secure checkout.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link view-project" data-project="1">View Project →</a>
+                    </div>
+                </div>
+                <div class="project-card" data-category="wordpress">
+                    <img src="assets/proj2.jpg" alt="Project 2" class="project-img">
+                    <div class="project-content">
+                        <h3 class="project-title">Corporate WordPress Site</h3>
+                        <p class="project-desc">Custom WordPress theme development for a corporate client with custom post types and advanced admin panel.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">WordPress</span>
+                            <span class="project-tag">PHP</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link view-project" data-project="2">View Project →</a>
+                    </div>
+                </div>
+                <div class="project-card" data-category="javascript">
+                    <img src="assets/proj3.jpg" alt="Project 3" class="project-img">
+                    <div class="project-content">
+                        <h3 class="project-title">Task Management App</h3>
+                        <p class="project-desc">A drag-and-drop task management application with local storage functionality and intuitive UI.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag">HTML5</span>
+                            <span class="project-tag">CSS3</span>
+                        </div>
+                        <a href="#" class="project-link view-project" data-project="3">View Project →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">My Services</h2>
+            <div class="services-container">
+                <div class="service-item card-3d">
+                    <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-desc">Custom website development from simple landing pages to complex web applications with clean, efficient code.</p>
+                </div>
+                <div class="service-item card-3d">
+                    <div class="service-icon"><i class="fab fa-wordpress"></i></div>
+                    <h3 class="service-title">WordPress Development</h3>
+                    <p class="service-desc">Custom theme and plugin development, site migrations, performance optimization, and ongoing maintenance.</p>
+                </div>
+                <div class="service-item card-3d">
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3 class="service-title">Responsive Design</h3>
+                    <p class="service-desc">Creating websites that work beautifully on all devices, from mobile phones to large desktop displays.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot Section -->
+    <section class="chatbot-section" id="chatbot">
+        <div class="container chatbot-container">
+            <div class="chatbot-info">
+                <h2>AI-Powered Chat Assistant</h2>
+                <p>Experience the power of AI with our advanced chatbot. It can answer questions about my services, projects, and experience using natural language processing.</p>
+                <ul class="chatbot-features">
+                    <li><i class="fas fa-check-circle"></i> Answers questions about my services and experience</li>
+                    <li><i class="fas fa-check-circle"></i> Provides information about my projects and skills</li>
+                    <li><i class="fas fa-check-circle"></i> Can assist with technical inquiries</li>
+                    <li><i class="fas fa-check-circle"></i> Available 24/7 for your convenience</li>
+                </ul>
+                <a href="#contact" class="btn">Get In Touch</a>
+            </div>
+            <div class="chatbot-box">
+                <div class="chatbox-header">
+                    <h3 class="chatbox-title">AI Assistant</h3>
+                    <span class="chatbox-close" id="chatbox-close"><i class="fas fa-times"></i></span>
+                </div>
+                <div class="chatbox-log" id="chatbox-log">
+                    <div class="chat-message bot">
+                        Hello! I'm Ebne's AI assistant. How can I help you today? You can ask me about his services, projects, or experience.
+                    </div>
+                </div>
+                <div class="chatbox-input">
+                    <input type="text" id="chatbox-input" placeholder="Type your message...">
+                    <button class="chatbox-send" id="chatbox-send"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item card-3d">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>contact@ebnemiraj.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item card-3d">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+880 1234 567890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item card-3d">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Dhaka, Bangladesh</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form card-3d">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Your Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="Enter your name">
+                            <div class="form-error" id="name-error">Please enter your name</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Your Email</label>
+                            <input type="email" id="email" class="form-input" placeholder="Enter your email">
+                            <div class="form-error" id="email-error">Please enter a valid email</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Your Message</label>
+                            <textarea id="message" class="form-input" placeholder="Enter your message"></textarea>
+                            <div class="form-error" id="message-error">Please enter your message</div>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h4>EBNE MIRAJ</h4>
+                    <p>Technical Expert specializing in web development, WordPress, and JavaScript applications.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">WordPress Development</a></li>
+                        <li><a href="#">Responsive Design</a></li>
+                        <li><a href="#">Technical Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Ebne Miraj Malik. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" id="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Project Modal -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modal-close">&times;</span>
+            <img src="" alt="Project" class="modal-img" id="modal-img">
+            <h2 class="modal-title" id="modal-title"></h2>
+            <p class="modal-subtitle" id="modal-subtitle"></p>
+            <p class="modal-desc" id="modal-desc"></p>
+            <div class="modal-tags" id="modal-tags"></div>
+            <div class="modal-links">
+                <a href="#" class="btn" id="modal-live">Live Preview</a>
+                <a href="#" class="btn btn-outline" id="modal-github">GitHub</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
